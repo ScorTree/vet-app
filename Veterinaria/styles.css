@@ -1,0 +1,73 @@
+/* Mobile app mockup styles - Material blue theme */
+:root{
+  --bg:#f3f7fb;
+  --card:#ffffff;
+  --primary:#2563eb;
+  --muted:#6b7280;
+  --radius:14px;
+  --maxw:420px;
+}
+*{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+body{margin:0;display:flex;justify-content:center;background:var(--bg);padding:20px 0;}
+#app{width:100%;max-width:var(--maxw);min-height:812px;background:transparent;position:relative;}
+.screen{display:none;}
+.screen.active{display:block;}
+.hidden{display:none;}
+.login-card{margin:60px 16px;padding:24px;background:var(--card);border-radius:18px;box-shadow:0 8px 30px rgba(2,6,23,0.08);text-align:center}
+.logo{font-size:34px;margin-bottom:6px}
+.login-card h2{margin:6px 0 2px}
+.login-card input{width:100%;padding:12px;margin:8px 0;border-radius:10px;border:1px solid #e6eefb}
+.btn{display:inline-block;padding:12px 14px;border-radius:10px;border:0;background:transparent;cursor:pointer}
+.btn.primary{background:var(--primary);color:#fff;width:100%;font-weight:600}
+.muted{color:var(--muted);font-size:13px}
+.small{font-size:12px}
+
+.app-header{height:56px;background:var(--card);border-radius:12px;padding:8px 12px;display:flex;align-items:center;gap:8px;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+.icon-btn{background:transparent;border:0;font-size:20px;cursor:pointer}
+.title{flex:1;text-align:center;font-weight:700}
+.menu{
+  position:fixed;
+  left:-280px;
+  top:40px;
+  width:260px;
+  height:calc(100% - 80px);
+  background:#0f172a;
+  color:#fff;
+  padding:16px;
+  border-radius:12px;
+  box-shadow:0 20px 40px rgba(2,6,23,0.5);
+  transition:left 0.28s;
+  display:flex;
+  flex-direction:column;
+  overflow-y:auto;        /* ✅ Permite desplazamiento vertical */
+  scrollbar-width:none;   /* Oculta la barra en Firefox */
+  overflow-y: scroll; /* Forzar scroll visible */
+}
+.menu::-webkit-scrollbar{display:none;width: 6px;} /* Oculta la barra en Chrome */
+.menu::-webkit-scrollbar-thumb{
+  background: rgba(255,255,255,0.3);
+  border-radius: 4px;
+}
+.menu.open{left:12px}
+.menu .logo{background:#fff;color:#0f172a;border-radius:8px;padding:6px;display:inline-block}
+.menu nav{margin-top:12px;display:flex;flex-direction:column;gap:8px}
+.menu nav a{color:#fff;text-decoration:none;padding:10px;border-radius:8px;font-weight:600}
+.menu-footer{position:absolute;bottom:12px;left:16px;font-size:13px;opacity:0.8}
+
+.viewport{margin-top:12px;background:var(--card);border-radius:18px;padding:18px;min-height:640px;box-shadow:0 10px 30px rgba(2,6,23,0.06);overflow:hidden}
+.mobile h3{margin:0 0 12px;font-size:18px}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.stat{flex:1;background:#f8fbff;padding:12px;border-radius:10px;text-align:center;border:1px solid rgba(37,99,235,0.08)}
+.stat .num{font-weight:800;font-size:18px;color:var(--primary)}
+.card.small{padding:12px;border-radius:10px;background:#f8fafc;border:1px solid #e5f0ff;margin-bottom:12px}
+.list{list-style:none;padding:0;margin:0}
+.list li{background:#f7f9fc;padding:12px;border-radius:10px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.full{width:100%;margin-top:12px}
+
+.app-footer{height:48px;margin-top:12px;background:transparent;display:flex;justify-content:space-between;align-items:center;padding:0 8px;color:var(--muted);font-size:13px}
+
+/* responsive */
+@media (max-width:420px){
+  #app{padding:0 8px}
+  .menu.open{left:8px}
+}

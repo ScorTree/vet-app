@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Clínica Vet - App Mockup</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <!-- Login screen -->
+  <div id="login" class="screen active">
+    <div class="card login-card">
+      <div class="logo">🐾</div>
+      <h2>Clínica Veterinaria</h2>
+      <p class="muted">Accede para ver la maqueta interactiva</p>
+      <input id="inputUser" placeholder="Usuario" />
+      <input id="inputPass" type="password" placeholder="Contraseña" />
+      <button id="btnLogin" class="btn primary">Entrar</button>
+      <p class="muted small">Usuario: estudiante · Contraseña: 1234</p>
+    </div>
+  </div>
+
+  <!-- Main app container -->
+  <div id="mainApp" class="hidden">
+    <header class="app-header">
+      <button id="hambtn" class="icon-btn">☰</button>
+      <div class="title" id="screenTitle">Dashboard</div>
+      <button id="backBtn" class="icon-btn hidden">←</button>
+    </header>
+
+    <aside id="menu" class="menu">
+      <div class="menu-top">
+        <div class="logo">🐾</div>
+        <div class="clinic">Clínica Veterinaria</div>
+      </div>
+      <nav>
+        <a data-target="dashboard">Dashboard</a>
+        <a data-target="propietarios">Propietarios</a>
+        <a data-target="pacientes">Pacientes</a>
+        <a data-target="veterinarios">Veterinarios</a>
+        <a data-target="consultas">Consultas</a>
+        <a data-target="estudios">Estudios clínicos</a>
+        <a data-target="hospitalizacion">Hospitalización</a>
+        <a data-target="cirugias">Cirugías</a>
+        <a data-target="farmacia">Farmacia / Productos</a>
+        <a data-target="proveedores">Proveedores</a>
+        <a data-target="pagos">Pagos</a>
+        <a data-target="emergencias">Emergencias</a>
+        <a data-target="visitas">Visitas periódicas</a>
+        <a data-target="auditorias">Auditorías</a>
+      </nav>
+      <div class="menu-footer"></div>
+    </aside>
+
+    <main id="viewport" class="viewport">
+      <!-- 14 mobile-style screens -->
+      <section id="dashboard" class="screen mobile active">
+        <h3>Dashboard</h3>
+        <div class="stats">
+          <div class="stat"><div class="num">12</div><div class="label">Consultas hoy</div></div>
+          <div class="stat"><div class="num">3</div><div class="label">Cirugías</div></div>
+          <div class="stat"><div class="num">5</div><div class="label">Hospitalizados</div></div>
+          <div class="stat"><div class="num">2</div><div class="label">Pagos pendientes</div></div>
+        </div>
+        <div class="card small">Próxima consulta: <strong>2025-10-24 11:00 - Rex</strong></div>
+        <button class="btn full primary" data-target="pacientes">Ir a Pacientes</button>
+      </section>
+
+      <section id="propietarios" class="screen mobile">
+        <h3>Propietarios</h3>
+        <ul class="list">
+          <li><strong>María López</strong><span>55-1234-5678</span></li>
+          <li><strong>J. Pérez</strong><span>55-8765-4321</span></li>
+        </ul>
+        <button class="btn full primary">Agregar propietario</button>
+      </section>
+
+      <section id="pacientes" class="screen mobile">
+        <h3>Pacientes</h3>
+        <ul class="list">
+          <li><strong>Rex</strong><span>Perro · Labrador · 4 años</span></li>
+          <li><strong>Gata</strong><span>Gato · Siames · 2 años</span></li>
+        </ul>
+        <button class="btn full primary" data-target="consultas">Agendar consulta</button>
+      </section>
+
+      <section id="veterinarios" class="screen mobile">
+        <h3>Veterinarios</h3>
+        <ul class="list">
+          <li><strong>Dr. García</strong><span>Cirugía · 9:00-17:00</span></li>
+        </ul>
+        <button class="btn full primary">Agregar veterinario</button>
+      </section>
+
+      <section id="consultas" class="screen mobile">
+        <h3>Consultas</h3>
+        <ul class="list">
+          <li><strong>2025-10-24 · 11:00</strong><span>Rex · Dr. García · Vacunas</span></li>
+        </ul>
+        <button class="btn full primary">Nueva consulta</button>
+      </section>
+
+      <section id="estudios" class="screen mobile">
+        <h3>Estudios clínicos</h3>
+        <ul class="list">
+          <li><strong>Hemograma</strong><span>Rex · 2025-10-20 · Normal</span></li>
+        </ul>
+        <button class="btn full primary">Registrar estudio</button>
+      </section>
+
+      <section id="hospitalizacion" class="screen mobile">
+        <h3>Hospitalización</h3>
+        <ul class="list">
+          <li><strong>Rex</strong><span>Ingreso: 2025-10-22 · Postoperatorio</span></li>
+        </ul>
+        <button class="btn full primary">Registrar ingreso</button>
+      </section>
+
+      <section id="cirugias" class="screen mobile">
+        <h3>Cirugías</h3>
+        <ul class="list">
+          <li><strong>Esterilización</strong><span>Rex · Dr. García · 45 min</span></li>
+        </ul>
+        <button class="btn full primary">Registrar cirugía</button>
+      </section>
+
+      <section id="farmacia" class="screen mobile">
+        <h3>Farmacia / Productos</h3>
+        <ul class="list">
+          <li><strong>MED001</strong><span>Vacuna antirrábica · Stock:12</span></li>
+        </ul>
+        <button class="btn full primary">Agregar producto</button>
+      </section>
+
+      <section id="proveedores" class="screen mobile">
+        <h3>Proveedores</h3>
+        <ul class="list">
+          <li><strong>Insumos SA</strong><span>contacto@insumos.com</span></li>
+        </ul>
+        <button class="btn full primary">Agregar proveedor</button>
+      </section>
+
+      <section id="pagos" class="screen mobile">
+        <h3>Pagos / Facturación</h3>
+        <ul class="list">
+          <li><strong>Rex</strong><span>Consulta · $500 · Tarjeta · Pagado</span></li>
+        </ul>
+        <button class="btn full primary">Registrar pago</button>
+      </section>
+
+      <section id="emergencias" class="screen mobile">
+        <h3>Emergencias</h3>
+        <ul class="list">
+          <li><strong>02:30</strong><span>Gata · Suturas · Dr. García</span></li>
+        </ul>
+        <button class="btn full primary">Registrar emergencia</button>
+      </section>
+
+      <section id="visitas" class="screen mobile">
+        <h3>Visitas periódicas</h3>
+        <ul class="list">
+          <li><strong>Rex</strong><span>Semanal · Antibiótico · Próx: 2025-10-31</span></li>
+        </ul>
+        <button class="btn full primary">Registrar visita</button>
+      </section>
+
+      <section id="auditorias" class="screen mobile">
+        <h3>Auditorías</h3>
+        <ul class="list">
+          <li><strong>2025-09-01</strong><span>Revisión de stock · Implementar control</span></li>
+        </ul>
+        <button class="btn full primary">Registrar auditoría</button>
+      </section>
+
+    </main>
+
+    <footer class="app-footer">
+      <div class="left">© Clínica Vet</div>
+      <div class="right">Modo demo</div>
+    </footer>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
